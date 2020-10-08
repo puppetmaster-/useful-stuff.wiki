@@ -36,5 +36,7 @@ For example, the following will match a line (stored in the shell variable line)
 
 ## Links
 [all about curly braces bash](https://www.linux.com/topic/desktop/all-about-curly-braces-bash/)
+
 [b0rk - brackets cheat sheet](https://twitter.com/b0rk/status/1312573876640063488/photo/1)
+
 [bash - manual](http://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html)
