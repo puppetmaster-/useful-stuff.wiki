@@ -1,36 +1,36 @@
 ## $(()) - arithmetic
-x=$((1+1))
+`x=$((1+1))`
 
 ## brace expansion
-xyz{.gif,.png} -> xyz.gif xyz.png
+`xyz{.gif,.png}` -> xyz.gif xyz.png
 
 ## array
-x=(1 2 3 4)
+`x=(1 2 3 4)`
 
 ## reference a variable
-${var}
+`${var}`
 
 ## run a command and assign output
-VAR={cat file.txt}
+`VAR={cat file.txt}`
 
 ## ${parameter/pattern/string} - pattern matching
-${var//search/replace}
+`${var//search/replace}`
 
 ## ${} - parameter expansion
-month=("Jan" "Feb" "Mar" "Apr" "May" "Jun" "Jul" "Aug" "Sep" "Oct" "Nov" "Dec")
-${month[3]}
+`month=("Jan" "Feb" "Mar" "Apr" "May" "Jun" "Jul" "Aug" "Sep" "Oct" "Nov" "Dec")`
+`${month[3]}`
 
 ## run group of commands in a subshell
-(cd ~/music; pwd)
+`(cd ~/music; pwd)`
 
 ## run group of commands in same process
-((cd ~/music; pwd))
+`((cd ~/music; pwd))`
 
 ## [
 In Bash the [ is a builtin command as well as an executable. [[ is just a keyword to Bash.
 
-## [[ .. ]] - regex example
-[[ $line =~ [[:space:]]*?(a)b ]]
+## regex example
+`[[ $line =~ [[:space:]]*?(a)b ]]`
 For example, the following will match a line (stored in the shell variable line) if there is a sequence of characters in the value consisting of any number, including zero, of space characters, zero or one instances of ‘a’, then a ‘b’:
 
 ## Links
