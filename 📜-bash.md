@@ -33,7 +33,9 @@ In Bash the [ is a builtin command as well as an executable. [[ is just a keywor
 ## regex example
 `[[ $line =~ [[:space:]]*?(a)b ]]`
 For example, the following will match a line (stored in the shell variable line) 
+
 if there is a sequence of characters in the value consisting of any number, including zero, 
+
 of space characters, zero or one instances of ‘a’, then a ‘b’:
 
 ## Links
