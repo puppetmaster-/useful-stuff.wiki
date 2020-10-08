@@ -18,6 +18,7 @@
 
 ## ${} - parameter expansion
 `month=("Jan" "Feb" "Mar" "Apr" "May" "Jun" "Jul" "Aug" "Sep" "Oct" "Nov" "Dec")`
+
 `${month[3]}`
 
 ## run group of commands in a subshell
