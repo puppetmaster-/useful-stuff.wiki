@@ -42,6 +42,8 @@ of space characters, zero or one instances of ‘a’, then a ‘b’:
 ## Links
 [all about curly braces bash](https://www.linux.com/topic/desktop/all-about-curly-braces-bash/)
 
-[b0rk - brackets cheat sheet](https://twitter.com/b0rk/status/1312573876640063488/photo/1)
-
 [bash - manual](http://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html)
+
+[b0rk - bash error](https://twitter.com/b0rk/status/1314345978963648524)
+
+[b0rk - brackets cheat sheet](https://twitter.com/b0rk/status/1312573876640063488/photo/1)
