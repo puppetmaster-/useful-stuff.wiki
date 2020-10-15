@@ -22,3 +22,9 @@ match hash_map.get("Norway"){
 ```rust
 *hash_map.get_mut("Norway").unwrap() += 1 
 ```
+
+# div
+## println
+```rust
+println!("text {:#x?}", var);
+```
