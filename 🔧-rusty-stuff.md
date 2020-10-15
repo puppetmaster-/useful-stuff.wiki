@@ -24,7 +24,33 @@ match hash_map.get("Norway"){
 ```
 
 # div
-## println
+## fancy println
 ```rust
 println!("text {:#x?}", var);
+```
+## bit mask
+```rust
+let bit_mask=0b0000_1011_1000_0000;
+```
+## ternary operation (kind of)
+```rust
+let x = if is_foo { foo } else { bar };
+```
+```rust
+print!("{:0width$x} ",
+    match size {
+        1 => line[i - offs] as u32,
+        2 => u16::from_le_bytes(slice.try_into().unwrap()) as u32,
+        4 => u32::from_le_bytes(slice.try_into().unwrap()) as u32,
+        _ => {
+            panic!("invalid size");
+        }
+    },
+    width = size * 2
+);
+```
+## split string in code without getting newline
+```rust
+let very_long_text = Lorem Ipsum is simply dummy text  \
+                     of the printing and typesetting industry;
 ```
