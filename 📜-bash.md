@@ -39,6 +39,15 @@ if there is a sequence of characters in the value consisting of any number, incl
 
 of space characters, zero or one instances of ‘a’, then a ‘b’:
 
+## alias
+
+use alias in script
+
+```
+alias foo="echo test"
+$ echo ${BASH_ALIASES[foo]}
+```
+
 ## Links
 [all about curly braces bash](https://www.linux.com/topic/desktop/all-about-curly-braces-bash/)
 
