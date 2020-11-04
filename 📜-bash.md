@@ -47,3 +47,5 @@ of space characters, zero or one instances of ‘a’, then a ‘b’:
 [b0rk - bash error](https://twitter.com/b0rk/status/1314345978963648524)
 
 [b0rk - brackets cheat sheet](https://twitter.com/b0rk/status/1312573876640063488/photo/1)
+
+[echo with color](https://misc.flogisoft.com/bash/tip_colors_and_formatting)
