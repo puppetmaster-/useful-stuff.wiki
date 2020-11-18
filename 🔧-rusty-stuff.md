@@ -1,5 +1,7 @@
 ![rust-logo-blk](https://user-images.githubusercontent.com/10463138/89562672-9c39bb80-d81a-11ea-9e45-0fbaf8f60b2d.png)
 
+# Performanc
+[https://nnethercote.github.io/perf-book/compile-times.html](https://nnethercote.github.io/perf-book/compile-times.html)
 # HashMap
 ## create
 ```rust
