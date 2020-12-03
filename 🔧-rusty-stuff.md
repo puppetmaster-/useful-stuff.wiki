@@ -56,3 +56,5 @@ print!("{:0width$x} ",
 let very_long_text = Lorem Ipsum is simply dummy text  \
                      of the printing and typesetting industry;
 ```
+## number as f32
+number as _ (works also)
