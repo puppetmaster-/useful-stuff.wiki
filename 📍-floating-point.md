@@ -9,3 +9,7 @@
 use 0.125 or 0.0625 instead of 0.1
 
 1/2 or 1/4 or 1/8 .....
+
+## Rust (glam lib)
+// f32 == f32
+if vec2.abs_diff_eq(vec2, f32::EPSILON)
