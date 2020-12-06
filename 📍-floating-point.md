@@ -11,7 +11,6 @@ use 0.125 or 0.0625 instead of 0.1
 1/2 or 1/4 or 1/8 .....
 
 ## Rust (glam lib)
-https://discordapp.com/channels/710177966440579103/710180051349405746/783858979603611678
 
 // f32 == f32
 
