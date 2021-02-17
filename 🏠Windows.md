@@ -1,0 +1,2 @@
+## Open files without file extension with a double click
+![2021-02-17 15_32_36-Registrierungs-Editor](https://user-images.githubusercontent.com/10463138/108219253-d5da7000-7135-11eb-84fe-f6a10bf8a1b0.png)
