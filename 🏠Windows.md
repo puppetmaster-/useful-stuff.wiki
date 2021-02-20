@@ -1,7 +1,16 @@
 ## Open files without file extension with a double click
 ![2021-02-17 15_32_36-Registrierungs-Editor](https://user-images.githubusercontent.com/10463138/108219253-d5da7000-7135-11eb-84fe-f6a10bf8a1b0.png)
 
-## Open CommandLine in the same place as the opened folder
+## Open Command Prompt  in the same place as the opened folder
 simply enter **cmd** in the address line and confirm with [Enter]
 
 ![2021-02-17 15_39_45-](https://user-images.githubusercontent.com/10463138/108220464-0a9af700-7137-11eb-92bf-f0653dab21d0.png)
+
+## something has changed
+(e.g. .url files have no icon anymore)
+
+open Command Prompt as Administrator and run this command
+
+`sfc /scannow`
+
+The SFC scan will scan for corrupt system files and try to repair it. 
