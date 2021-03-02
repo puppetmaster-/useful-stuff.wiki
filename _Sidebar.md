@@ -1,5 +1,5 @@
 * **rust**
-* * [🌍Drust wasm](https://github.com/puppetmaster-/useful-stuff/wiki/%F0%9F%8C%8D-rust-wasm)
+* * [🌍rust wasm](https://github.com/puppetmaster-/useful-stuff/wiki/%F0%9F%8C%8D-rust-wasm)
 * * [🐸godot and rust](https://github.com/puppetmaster-/useful-stuff/wiki/%F0%9F%90%B8-Godot-and-Rust)
 * * [🤖android and rust](https://github.com/puppetmaster-/useful-stuff/wiki/%F0%9F%A4%96rust-android)
 * * [🔧rusty stuff](https://github.com/puppetmaster-/useful-stuff/wiki/%F0%9F%94%A7-rusty-stuff)
