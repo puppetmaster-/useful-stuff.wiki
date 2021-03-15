@@ -9,5 +9,6 @@ B R O W S E R<br>
 … [🔑account activity](https://github.com/puppetmaster-/useful-stuff/wiki/%F0%9F%94%91-account-activity)<br>
 O S<br>
 … [🏠windows](https://github.com/puppetmaster-/useful-stuff/wiki/%F0%9F%8F%A0Windows)<br>
+… [🐧Linux File Directory](https://github.com/puppetmaster-/useful-stuff/wiki/%F0%9F%90%A7Linux-File-Directory)<br>
 … [📜bash](https://github.com/puppetmaster-/useful-stuff/wiki/%F0%9F%93%9C-bash)<br>
 … [💻hardware](https://github.com/puppetmaster-/useful-stuff/wiki/%F0%9F%92%BBhardware)<br>
