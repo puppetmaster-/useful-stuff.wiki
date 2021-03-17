@@ -14,3 +14,6 @@ open Command Prompt as Administrator and run this command
 `sfc /scannow`
 
 The SFC scan will scan for corrupt system files and try to repair it. 
+
+## telemetry
+[how to deactivate telemery in german from BSI](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Cyber-Sicherheit/SiSyPHus/Analyse_Telemetriekomponente_1_2.html)
