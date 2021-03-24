@@ -1,7 +1,7 @@
 R U S T<br>
 … [🌍rust wasm](https://github.com/puppetmaster-/useful-stuff/wiki/%F0%9F%8C%8D-rust-wasm)<br>
 … [🐸godot and rust](https://github.com/puppetmaster-/useful-stuff/wiki/%F0%9F%90%B8-Godot-and-Rust)<br>
-… [🤖android and rust](https://github.com/puppetmaster-/useful-stuff/wiki/%F0%9F%A4%96rust-android)<br>
+… [💎android and rust](https://github.com/puppetmaster-/useful-stuff/wiki/%F0%9F%A4%96rust-android)<br>
 … [🔧rusty stuff](https://github.com/puppetmaster-/useful-stuff/wiki/%F0%9F%94%A7-rusty-stuff)<br>
 B R O W S E R<br>
 … [🔍search engine](https://github.com/puppetmaster-/useful-stuff/wiki/%F0%9F%94%8Dsearch)<br>
