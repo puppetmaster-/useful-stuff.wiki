@@ -22,3 +22,11 @@ The SFC scan will scan for corrupt system files and try to repair it.
 Disable WPBT Execution
 
 `"HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager" /v "DisableWpbtExecution" /t REG_DWORD /d "1" /f`
+
+## disable Windows 11 upgrade
+``
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate]
+"TargetReleaseVersion"=dword:00000001
+"ProductVersion"="Windows 10"
+"TargetReleaseVersionInfo"="21H2"
+``
