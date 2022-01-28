@@ -58,3 +58,9 @@ let very_long_text = Lorem Ipsum is simply dummy text  \
 ```
 ## number as f32
 number as _ (works also)
+
+## more debug output
+```
+set RUST_BACKTRACE=1 or set RUST_BACKTRACE=full
+cargo run
+```
